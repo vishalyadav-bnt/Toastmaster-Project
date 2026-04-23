@@ -1,0 +1,78 @@
+/* CSS for MemberForm Component */
+
+.form-overlayy {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    z-index: 1000;
+    margin: 10px;
+}
+
+.form-containery {
+    background-color: #fff;
+    padding: 22px; /* Further reduced padding */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 900px; /* Reduced max-width */
+    width: 100%;
+    height: 100vh;
+}
+
+.form-containery h2 {
+    margin-bottom: 12px; /* Further reduced margin-bottom */
+    font-size: 20px; /* Further reduced font size */
+    text-align: center;
+    color: #333;
+   
+}
+
+.form-containery label {
+    display: block;
+    margin-bottom: 5px; /* Further reduced margin-bottom */
+    font-weight: bold;
+    color: #333;
+}
+
+.form-containery input[type="text"],
+.form-containery input[type="email"],
+.form-containery input[type="date"],
+.form-containery input[type="time"] {
+    width: calc(100% - 12px); /* Further reduced width */
+    padding: 5px; /* Further reduced padding */
+    margin-bottom: 8px; /* Further reduced margin-bottom */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 13px; /* Slightly smaller font size */
+}
+
+.form-containery input[type="submit"] {
+    width: 100%;
+    padding: 7px; /* Further reduced padding */
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 15px; /* Slightly smaller font size */
+    cursor: pointer;
+}
+
+.form-containery input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 7px; /* Further reduced padding */
+    margin-bottom: 8px; /* Further reduced margin-bottom */
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    text-align: center;
+}

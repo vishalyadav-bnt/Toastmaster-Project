@@ -1,0 +1,59 @@
+/* Image Slider Container */
+.default-home-page {
+    padding: 20px; /* Space around the slider */
+    margin-left: 200px; /* Adjust based on your sidebar width */
+    box-sizing: border-box; /* Include padding in the width calculation */
+    max-width: calc(100% - 220px); /* Prevent container from exceeding viewport width */
+    overflow: hidden; /* Prevent overflow */
+}
+
+/* Image Slider */
+.slick-slider {
+    position: relative;
+}
+
+.slick-slide {
+    text-align: center; /* Center align content inside slides */
+}
+
+.slick-dots {
+    bottom: 10px; /* Adjust dots' position */
+}
+
+.slick-dots li button:before {
+    font-size: 10px; /* Size of the dots */
+    color: #333; /* Color of the inactive dots */
+}
+
+.slick-dots li.slick-active button:before {
+    color: #007bff; /* Color of the active dot */
+}
+
+.slider-image {
+    width: 100%; /* Make images responsive */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Optional: add border radius for rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional: add shadow for depth */
+    object-fit: cover; /* Ensure images cover the slider container */
+}
+
+/* Arrows styling (if you want to customize them) */
+.slick-prev, .slick-next {
+    font-size: 24px; /* Adjust size of arrows */
+    color: #333; /* Arrow color */
+    width: 40px; /* Arrow width */
+    height: 40px; /* Arrow height */
+    z-index: 1000; /* Ensure arrows are above other content */
+}
+
+.slick-prev {
+    left: 10px; /* Position of the left arrow */
+}
+
+.slick-next {
+    right: 10px; /* Position of the right arrow */
+}
+
+.slick-prev:hover, .slick-next:hover {
+    color: #007bff; /* Arrow color on hover */
+}
